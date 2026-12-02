@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.2 · 2026-12-02 · author review 2/6
+Draft v0.1.3 · 2026-12-02 · author review 3/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -28,10 +28,19 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Editorial qualification: do not close the emulator during the single-session Cake sprint. If aborting, start a new fresh file for the attempt. Outside the sprint, use normal saves; no claim that closing the emulator resets the death counter or reverses Super Guide appearance.
 - No specific stage technique beyond the previous guide was supplied.
 
+## Author review — block 03/06 (2026-12-02)
+- World completion difficulty (normal stages, Star Coins and exits only): W1 Easy; W2 Medium; W3 Hard; W4 Hard; W5 Medium; W6 Medium; W7 Hard; W8 Medium; W9 Very hard.
+- Order: all normal stages first, then Star Coins and exits. Editorial adaptation: World 9 stages unlock through the corresponding earlier world's Star Coin collection.
+- Run 2A duration not remembered.
+- Difficult Star Coins: principally Ghost Houses. Difficult secret exits: Ghost Houses and Worlds 6 and 7.
+- Author left the level after four consecutive deaths. This is a conservative personal threshold, not a verified reset of the death counter.
+- Five shiny stars obtained without problems. No additional tips supplied.
+- Ratings displayed at world level, not attributed to individual achievements or restricted challenges. No specific coin location inferred.
+
 ## Review next
 - [x] General experience and controls
 - [x] Run 1 — 13-level sprint
-- [ ] Run 2A — five shiny stars
+- [x] Run 2A — five shiny stars
 - [ ] Run 2B — Worlds 1–8 challenges
 - [ ] World 9 and miscellaneous
 - [ ] Final personal evaluation
