@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.5 · 2026-12-02 · author review 5/6
+Draft v0.1.6 · 2026-12-02 · author review 6/6 complete
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -52,13 +52,23 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Credits Destroyer: ground pound to descend faster. No additional difficulty rating supplied.
 - No new information for World 9 red coins, green Toad Houses, Mass Extinction, 99 lives or other miscellaneous achievements; no ratings or techniques inferred.
 
+## Author review — block 06/06 (2026-12-02)
+- Personal playtime: approximately 20 hours; sprint approximately 1 hour (block 02).
+- Overall difficulty: 7/10; frustration: 6/10; enjoyment: 7/10.
+- Mastery recommendation: absolutely yes.
+- Recommended experience: intermediate platforming experience.
+- Best aspect: Super Mario, a gaming classic.
+- Worst aspect: frustrating World 9 challenges.
+- Final advice: configure controller mapping carefully. Exact controller bindings were not supplied.
+- All six author interview blocks completed. Independent profile confirmation, final catalog and red-ring review, and browser acceptance remain separate checks.
+
 ## Review next
 - [x] General experience and controls
 - [x] Run 1 — 13-level sprint
 - [x] Run 2A — five shiny stars
 - [x] Run 2B — Worlds 1–8 challenges
 - [x] World 9 and miscellaneous
-- [ ] Final personal evaluation
+- [x] Final personal evaluation
 - Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
 
 ## Sources
