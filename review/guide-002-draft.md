@@ -1,6 +1,6 @@
 # Guide 002 — WarioWare: Touched!
 
-Release candidate v0.9.0, 2026-12-02. Author review 6/6 and catalog editorial comparison complete; browser acceptance and release approval pending. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Version 1.0, 2026-12-02. Author review 6/6, catalog editorial comparison and user acceptance complete; release approved and committed for publication. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
@@ -10,8 +10,8 @@ Release candidate v0.9.0, 2026-12-02. Author review 6/6 and catalog editorial co
 - [x] Toy Room (six scored and five other challenges)
 - [x] Personal duration, difficulty, enjoyment and final advice
 - [x] Final catalog and gameplay-reference review
-- [ ] Browser acceptance test (not independently run)
-- [ ] Release approval
+- [x] Browser acceptance approved by user (not independently run)
+- [x] Release approval without original badges
 
 ## Author review — block 01/06 (2026-12-02)
 - Device: smartphone.
@@ -76,6 +76,14 @@ Release candidate v0.9.0, 2026-12-02. Author review 6/6 and catalog editorial co
 - All author ratings and personal notes preserved. No changes to IDs, point values, requirement strings or storage key.
 - Official supported hash page and image binary could not be opened by the research tool; link remains available from game page. No browser runtime test or Pages deployment verification. No badge images added; no forum post made.
 - Version 0.9.0 is a release candidate, not final publication.
+
+## Release decision — 2026-12-02 (v1.0.0)
+- User explicitly approved UAT and publication of WarioWare: Touched! V1.0 without original badges.
+- Acceptance recorded as user approval of the previously presented five checks. No independent browser runtime certification or backup round-trip claimed.
+- Guide 002 moved into published mastery guides on homepage; Guide 001 retained unchanged.
+- All 45 entries, 516 points, 28 difficulty ratings, 24 personal notes, stable IDs and local storage key preserved.
+- Remaining limitations: exact Snore Rope timing and piano trigger sequence not independently tested; supported hash details and cover rendering not independently verified. These do not change the stated official objectives. No forum post sent.
+- GitHub Pages deployment not independently verified.
 
 ## Sources
 - https://retroachievements.org/game/1199
