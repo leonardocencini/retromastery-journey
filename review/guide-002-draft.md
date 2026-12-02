@@ -1,11 +1,11 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.2, 2026-12-02. Author review 2/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Draft v0.1.3, 2026-12-02. Author review 3/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
 - [x] Story and score runs
-- [ ] Album completion and hard microgames
+- [x] Album completion and hard microgames
 - [ ] Extra mixes
 - [ ] Toy Room (six scored and five other challenges)
 - [ ] Personal duration, difficulty, enjoyment and final advice
@@ -27,6 +27,17 @@ Draft v0.1.2, 2026-12-02. Author review 2/6 complete. RA public catalog snapshot
 - Key advice: learn the different variants of microgames.
 - Ratings concern the character high-score runs, not individual microgames or Album difficulty. No exact boss technique supplied.
 - Integrated into all eleven high-score entries, the roadmap and author observations.
+
+## Author review — block 03/06 (2026-12-02)
+- Easy Album: Wario.
+- Medium Albums: Mona, Jimmy T., Kat & Ana, Mike, Wario-Man.
+- Hard Albums: Dr. Crygor, Ashley, 9-Volt & 18-Volt.
+- Difficult inputs: microphone and rotating the stylus.
+- Ashley boss: learn the attacks and patterns.
+- Wario-Man boss: timing.
+- Only some missing microgames were difficult to unlock.
+- No additional Album tips supplied. No exact individual microgame or boss sequence inferred.
+- All nine Album ratings and general boss advice integrated separately from high-score ratings.
 
 ## Sources
 - https://retroachievements.org/game/1199
