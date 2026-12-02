@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.4.1 · 2026-12-02 · author review 4/6
+Draft v0.1.5 · 2026-12-02 · author review 5/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -46,12 +46,18 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - 8-7 Spine Coaster Riches: learn exactly where to jump to collect as many coins as possible; no individual rating supplied. Author correction on 2026-12-02 supersedes the earlier brown-block advice.
 - Category ratings are not individual achievement ratings. Three specific author notes added to both route and general checklist. No new red-ring locations inferred.
 
+## Author review — block 05/06 (2026-12-02)
+- World 9 individual challenges: 9-1 Hard; 9-2 through 9-8 Very hard. No specific strategies supplied; earlier suggestions retained as editorial guidance.
+- Lucky Guesses: use known panel layouts rather than chance. Independently checked MarioWiki Power-up Panels page: six arrangements per world; chart and safe-panel guidance linked in roadmap and checklist.
+- Credits Destroyer: ground pound to descend faster. No additional difficulty rating supplied.
+- No new information for World 9 red coins, green Toad Houses, Mass Extinction, 99 lives or other miscellaneous achievements; no ratings or techniques inferred.
+
 ## Review next
 - [x] General experience and controls
 - [x] Run 1 — 13-level sprint
 - [x] Run 2A — five shiny stars
 - [x] Run 2B — Worlds 1–8 challenges
-- [ ] World 9 and miscellaneous
+- [x] World 9 and miscellaneous
 - [ ] Final personal evaluation
 - Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
 
@@ -61,3 +67,5 @@ https://www.mariowiki.com/Secret_exit
 https://www.mariowiki.com/New_Super_Mario_Bros._Wii
 https://www.gamesradar.com/new-super-mario-wii-exits-and-secrets-guide/
 https://retroachievements.org/achievement/574977
+
+https://www.mariowiki.com/Power-up_Panels#Possible_combinations
