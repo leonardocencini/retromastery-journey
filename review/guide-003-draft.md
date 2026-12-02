@@ -1,6 +1,6 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.6 · 2026-12-02 · author review 6/6 complete
-Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
+Release candidate v0.9.0 · 2026-12-02 · author review 6/6 complete; partial external audit and static QA
+Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Draft contains 86 transcribed entries, internal total 788; official set totals and missables reconfirmed on 2026-12-02. Individual recheck incomplete due to limited public page access. Base only.
 
 ## Checks
 - 77 courses, 231 coin checkboxes, 77 normal + 14 secret exits, 6 cannons, 13 sprint stage checks. Removed erroneous extra secret flags from source tables based on Mario Wiki's 14-exit list.
@@ -69,7 +69,18 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - [x] Run 2B — Worlds 1–8 challenges
 - [x] World 9 and miscellaneous
 - [x] Final personal evaluation
-- Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
+- [x] Editorial review of accessible official requirements and additional ring locations
+- [ ] Exhaustive individual RA requirement and red-ring verification (limited access)
+- [ ] Browser acceptance including roadmap backup/restore
+- [ ] Final publication approval
+
+## Editorial review — 2026-12-02 (RC 0.9.0)
+- Official game page independently reconfirmed 86 achievements, 788 points and two missables. Direct achievement pages for Cake (572328) and shiny stars (574977) confirm the core route. MarioWiki Completion confirms five-star prerequisites and permanent Toad Houses.
+- Public page opens showed only the first portion of the catalog; indexed extracts and player history provided additional requirements. Do not claim a new full 86/86 external comparison. Internal consistency verified: 86 entries, 788 points, 349 unique route IDs and all 86 achievement IDs represented in the roadmap.
+- World 4 RA community comment lists seven rings; added Castle and Airship. World 5 added 5-1; World 6 added 6-2 and 6-Airship; World 7 added 7-Tower. These documented additions do not establish exhaustive W5–8 lists. Remaining ring uncertainty retained.
+- Corrected 6-Airship boss advice: use the Clown Car and electrical barriers, not Bob-ombs. Clarified Mass Extinction requires enemies converted to lives at the flagpole; 6-1 and 3-2 community methods linked. No new author observations inferred.
+- Storage failure notification and backup status messages improved. Both storage keys and all 349 route IDs retained. Static structure and source review only; no independent browser runtime or export/import test. No publication or forum post authorized.
+- Author mastery date not independently confirmed.
 
 ## Sources
 https://retroachievements.org/game/95
@@ -79,3 +90,10 @@ https://www.gamesradar.com/new-super-mario-wii-exits-and-secrets-guide/
 https://retroachievements.org/achievement/574977
 
 https://www.mariowiki.com/Power-up_Panels#Possible_combinations
+
+https://www.mariowiki.com/Completion
+https://retroachievements.org/achievement/572328
+https://retroachievements.org/achievement/594620
+https://retroachievements.org/achievement/593240
+https://mario.mtwildwood.net/nsmb-wii/courses/
+https://mario.mtwildwood.net/nsmb-wii/courses/6-airship/
