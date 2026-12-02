@@ -1,15 +1,22 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.0, 2026-12-02. Author review pending. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. No individual gameplay claims yet. 
+Draft v0.1.1, 2026-12-02. Author review 1/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
-- [ ] General experience and controls
+- [x] General experience and controls
 - [ ] Story and score runs
 - [ ] Album completion and hard microgames
 - [ ] Extra mixes
 - [ ] Toy Room (six scored and five other challenges)
 - [ ] Personal duration, difficulty, enjoyment and final advice
 - [ ] Final editorial and browser review
+
+## Author review — block 01/06 (2026-12-02)
+- Device: smartphone.
+- Emulator: melonDS; platform/version not supplied.
+- Touch: fingers and capacitive stylus. Microphone: emulator microphone function; exact setting not supplied.
+- Recommended sequence: story → high scores → Albums → mixes → Toy Room.
+- No additional problems or advice supplied; this does not establish that no problems occurred.
 
 ## Sources
 - https://retroachievements.org/game/1199
