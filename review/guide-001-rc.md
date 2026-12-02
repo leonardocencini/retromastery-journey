@@ -38,6 +38,13 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - For the 16-lap pursuit, avoid the slow Ford/second-gear approach; prefer a McLaren on Coastal Parklands and learn police behavior. Exact variant, successful completion and elapsed time not yet confirmed.
 - Integrated into RC 0.6.1 as author observations, not as verified achievement unlocks.
 
+## Author review — block 02/08 (2026-12-02)
+- Championship difficulty: medium.
+- Critical events: 29, 30, 31 and 32. No particular car recommendation.
+- Effective techniques: manual downshifts, traffic management and circuit memorization.
+- Very fast cars: shortcuts are often not worthwhile; preserve speed on the main route where appropriate.
+- Integrated into RC 0.6.2: career roadmap, author insights and four event notes. No specific car, route or individual unlock setup claimed as tested.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
