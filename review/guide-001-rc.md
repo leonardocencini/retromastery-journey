@@ -1,6 +1,6 @@
-# Guide 001 — Release candidate 0.9.0
+# Guide 001 — Version 1.0 release record
 
-Status: **author review complete (8/8); final editorial checks and publication approval pending**.
+Status: **version 1.0 approved without badges and committed for publication; community sharing not performed**.
 
 ## Baseline and verification status
 - Current checklist contains 97 entries totaling 678 points; internal totals checked. Titles, individual point values and high-level descriptions compared with the complete public Exophase catalog on 2 December 2026; current RA page confirms set totals and a subset of individual entries. Badge IDs and trigger logic remain open.
@@ -103,15 +103,25 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Sources consulted: RA game 2999, Exophase catalog, PS2 NFS Wiki, SuperCheats walkthrough by AquaBlast, GameFAQs FAQ by scurty234.
 - No changes to checklist IDs, points, requirements, storage key or visitor progress.
 
+## Final editorial pass — 2026-12-02
+- Reopened official game page, Exophase full catalog, individual RA challenge pages and historical references. Official page confirms 97/678; all 97 titles, point values and high-level descriptions compared with the accessible secondary catalog. Official page pagination could not be fully opened. Source snapshots may be older than today's date.
+- Checked point arrays against the catalog and preserved all 97 IDs and the storage key.
+- Confirmed gold prerequisites for finale from NFS Wiki and GameFAQs, and the 31 Ultimate Racer event types against NFS Wiki. Removed unverified exact race configurations (cars, circuits, time targets, lap counts) from career tips; Championship type labels removed rather than asserting unverified classifications. Author notes remain intact. General tactics and confirmed reward names retained.
+- Special challenges: official RA links for five entries confirmed; Showoff and all custom race descriptions compared with Exophase. Exact winning configurations not provided by author remain unspecified; no unsupported third-party setup asserted as confirmed.
+- User explicitly approved release without original badge images after final content checks. No badge mapping required for this release.
+- Points prerequisite placed before advanced challenges. Homepage now lists guide 001 under published guides.
+- Static data checks completed. Full browser regression and JSON backup round-trip not independently performed. UAT previously approved by user. No forum post sent.
+
 ## Content gates
 - [x] Complete eight-block author interview and integrate reported gameplay experience.
 - [ ] Verify remaining exact challenge settings where not supplied; preserve uncertainty.
 - [x] Compare all 97 entries and point values with the complete public secondary catalog; confirm official aggregate totals.
 - [ ] Complete primary-source comparison of every RA entry and badge ID.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
-- [ ] Obtain correct original badge mapping, or explicitly approve a text-only release.
+- [x] User approved text-only achievement list (no original badges).
 - [ ] Confirm forum sharing with moderation where required; avoid promotional spam.
-- [ ] Author approves final version and sharing text.
+- [x] Author approves version 1.0 after content review, without original badges.
+- [ ] Community sharing text and actual forum posting remain separate.
 
 ## References
 - https://retroachievements.org/game/2999
