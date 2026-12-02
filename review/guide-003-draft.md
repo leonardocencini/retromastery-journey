@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.4 · 2026-12-02 · author review 4/6
+Draft v0.1.4.1 · 2026-12-02 · author review 4/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -43,7 +43,7 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Mini Ghost Houses: Medium; Airships without power-ups: Medium; red-coin sessions (Worlds 1–8): Easy. No individual strategies supplied for these groups.
 - 5-4 No Stowaway Aboard: Very hard, hardest challenge of this phase; use Ice Flower or Penguin Suit rather than Fire Flower.
 - 6-6 Keeping the Clothes Dry: repeated practice and patience; no individual rating supplied.
-- 8-7 Spine Coaster Riches: maximize multi-coin brown blocks; no individual rating supplied.
+- 8-7 Spine Coaster Riches: learn exactly where to jump to collect as many coins as possible; no individual rating supplied. Author correction on 2026-12-02 supersedes the earlier brown-block advice.
 - Category ratings are not individual achievement ratings. Three specific author notes added to both route and general checklist. No new red-ring locations inferred.
 
 ## Review next
