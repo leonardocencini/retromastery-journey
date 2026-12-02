@@ -1,6 +1,6 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.5, 2026-12-02. Author review 5/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Draft v0.1.6, 2026-12-02. Author review 6/6 complete; final editorial and browser review pending. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
@@ -8,7 +8,7 @@ Draft v0.1.5, 2026-12-02. Author review 5/6 complete. RA public catalog snapshot
 - [x] Album completion and hard microgames
 - [x] Extra mixes
 - [x] Toy Room (six scored and five other challenges)
-- [ ] Personal duration, difficulty, enjoyment and final advice
+- [x] Personal duration, difficulty, enjoyment and final advice
 - [ ] Final editorial and browser review
 
 ## Author review — block 01/06 (2026-12-02)
@@ -56,6 +56,16 @@ Draft v0.1.5, 2026-12-02. Author review 5/6 complete. RA public catalog snapshot
 - Pyoro T: medium; remain calm.
 - Snore Rope: very hard; practice, input at horizontal rope alignment; exact visual cue and duration unspecified.
 - Souvenirs obtained naturally. No additional issues reported for other five souvenir achievements; no ratings inferred.
+
+## Author review — block 06/06 (2026-12-02)
+- Personal playtime: approximately 18 hours.
+- Overall difficulty: 7/10; frustration: 8/10; enjoyment: 6/10.
+- No missable achievements encountered.
+- Recommended only to genre fans, with intermediate touchscreen game experience.
+- Positive: fun and goofy game.
+- Negative: frustration from the score requirements of some individual microgames.
+- No new final tip supplied. Practical takeaway reuses earlier author advice about microgame variants and prior Album practice, labeled accordingly.
+- Author interview complete. Final source verification and browser checks remain open.
 
 ## Sources
 - https://retroachievements.org/game/1199
