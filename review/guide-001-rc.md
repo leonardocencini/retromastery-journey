@@ -45,6 +45,13 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Very fast cars: shortcuts are often not worthwhile; preserve speed on the main route where appropriate.
 - Integrated into RC 0.6.2: career roadmap, author insights and four event notes. No specific car, route or individual unlock setup claimed as tested.
 
+## Author review — block 03/08 (2026-12-02)
+- Ultimate Racer difficulty: hard.
+- Critical events: 28 onward.
+- In-game pursuit tactics: slalom around obstacles and traffic; steer to the opposite side of spike strips, even if contacting a police car is unavoidable; use shortcuts.
+- Police-officer events: relatively easy, no special technique identified.
+- Integrated into RC 0.6.3 as author experience, including late career and special pursuit notes. No exact event-specific winning setup or unlock is asserted.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
