@@ -66,6 +66,17 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Zone Cam considered very useful for points accumulation.
 - Integrated into RC 0.6.5: optional points cleanup, all 18 NFS milestone notes and Zone Cam note. No farming rate or guaranteed total claimed.
 
+## Author review — block 06/08 (2026-12-02)
+- All six special achievements reported unlocked by the author.
+- Showoff: easy; class E, one opponent, Catch-Up off (option name independently confirmed).
+- Across the Line: easy; no personal timing method supplied.
+- 240 mph: hard; Coastal Parklands final bend, fifth gear, straight-line acceleration; author reports a wall collision afterward is acceptable. Required McLaren F1 NFS from official description.
+- Extreme Endurance: medium; no specific winning setup supplied.
+- Beat the Cops: hard; McLaren, avoid spike strips; exact variant and track unspecified.
+- 1 vs The Force: very hard; patience; earlier McLaren/Coastal Parklands recommendation retained without claiming exact winning setup or time.
+- Integrated into RC 0.6.6; author-reported unlock status is descriptive and does not change any visitor's saved checkboxes. 
+- Setting reference: https://gamefaqs.gamespot.com/ps2/538175-need-for-speed-hot-pursuit-2/faqs/19906
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
