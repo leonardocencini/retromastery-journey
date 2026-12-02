@@ -1,13 +1,13 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.4, 2026-12-02. Author review 4/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Draft v0.1.5, 2026-12-02. Author review 5/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
 - [x] Story and score runs
 - [x] Album completion and hard microgames
 - [x] Extra mixes
-- [ ] Toy Room (six scored and five other challenges)
+- [x] Toy Room (six scored and five other challenges)
 - [ ] Personal duration, difficulty, enjoyment and final advice
 - [ ] Final editorial and browser review
 
@@ -47,6 +47,15 @@ Draft v0.1.4, 2026-12-02. Author review 4/6 complete. RA public catalog snapshot
 - Main advice: broad familiarity with the microgames.
 - No individual techniques supplied for Monster Megamix or Gnarly Mix; no specific winning sequence inferred.
 - All three Mix ratings, author notes and roadmap recommendation integrated.
+
+## Author review — block 05/06 (2026-12-02)
+- Air Dude: hard; avoid maximum microphone intensity; allow plane oscillation.
+- Big Hurl: hard; release timing.
+- Juggle Boy: not remembered; no personal rating or technique.
+- Orbit Ball: medium; do not spam lines.
+- Pyoro T: medium; remain calm.
+- Snore Rope: very hard; practice, input at horizontal rope alignment; exact visual cue and duration unspecified.
+- Souvenirs obtained naturally. No additional issues reported for other five souvenir achievements; no ratings inferred.
 
 ## Sources
 - https://retroachievements.org/game/1199
