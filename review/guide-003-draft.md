@@ -1,11 +1,11 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.0 · 2026-12-02
+Draft v0.1.1 · 2026-12-02 · author review 1/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
 - 77 courses, 231 coin checkboxes, 77 normal + 14 secret exits, 6 cannons, 13 sprint stage checks. Removed erroneous extra secret flags from source tables based on Mario Wiki's 14-exit list.
 - Ring lists W1–3 and W9 supported by RA comments, W4 additional 4-4 found; W6 additional 6-1, W8 additional 8-7 from course guide. W4–8 complete ring lists not exhaustively audited; label accordingly.
-- Death count can persist across stage changes; removed advice to assume stage change resets counter. Normal saves only. No author mastery status claimed.
+- Death count can persist across stage changes; removed advice to assume stage change resets counter. Normal saves only. Author subsequently reported mastery completion in block 01; independent profile confirmation pending.
 - Separate achievement and route storage; backup includes route array; no changes to older guides. Static QA only; live browser and image rendering untested. Original badges omitted.
 
 ## Structure approval — 2026-12-02
@@ -13,8 +13,21 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Layout approval is separate from content validation, browser UAT and final publication.
 - Guide 003 retains its run-by-run and world-by-world structure; earlier guides remain unchanged.
 
+## Author review — block 01/06 (2026-12-02)
+- Mastery completed, reported by the author; independent account verification not performed in this update.
+- Emulator: Dolphin. Device, emulator version and controller model not specified.
+- Controller mapped to the horizontal Wii Remote configuration; exact bindings not supplied.
+- Run sequence: initial sprint and completion on the same save file.
+- Original July guide rated essential. Main advice: follow the guide.
+- This confirms the overall approach, not every stage-specific technique or ring list.
+
 ## Review next
-- Confirm author current mastery status, sprint route and controls.
+- [x] General experience and controls
+- [ ] Run 1 — 13-level sprint
+- [ ] Run 2A — five shiny stars
+- [ ] Run 2B — Worlds 1–8 challenges
+- [ ] World 9 and miscellaneous
+- [ ] Final personal evaluation
 - Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
 
 ## Sources
