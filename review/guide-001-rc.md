@@ -1,12 +1,12 @@
-# Guide 001 — Release candidate 0.6.0
+# Guide 001 — Release candidate 0.6.8
 
-Status: review candidate, **not approved for final publication**.
+Status: **author review complete (8/8); final editorial checks and publication approval pending**.
 
-## Confirmed on 2026-12-02
-- Base set: 97 achievements, 678 points (RetroAchievements game 2999 and Exophase).
+## Baseline and verification status
+- Current checklist contains 97 entries totaling 678 points; internal totals checked. Exact official names, requirements and badge IDs require independent comparison with the current RA set.
 - 97 unique local IDs retained; no storage key change.
-- Both career trees require gold through event 31 for the bonus finale (PS2 wiki and GameFAQs).
-- Official Hardcore rules linked.
+- Career finale prerequisites are described in the guide; full event-by-event source audit remains open.
+- Official Hardcore rules linked; individual external links still require validation.
 
 ## User acceptance test — 2026-12-02
 
@@ -85,8 +85,18 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Recommended for intermediate racing players.
 - Integrated into RC 0.6.7 as an author mastery snapshot; visitor checklist data remains unchanged.
 
+## Author review — block 08/08 (2026-12-02)
+- Mastery enjoyment: 6/10.
+- Recommendation: absolutely yes.
+- Main downside: repetition.
+- Key advice: learn manual transmission from the beginning.
+- No best aspect or additional notes supplied; none invented.
+- Integrated into RC 0.6.8 as the author's final thoughts and enjoyment metric.
+
 ## Content gates
-- [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
+- [x] Complete eight-block author interview and integrate reported gameplay experience.
+- [ ] Verify remaining exact challenge settings where not supplied; preserve uncertainty.
+- [ ] Independently compare every entry and point value with the current official RA set; remove or correct unsupported source claims.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
 - [ ] Obtain correct original badge mapping, or explicitly approve a text-only release.
 - [ ] Confirm forum sharing with moderation where required; avoid promotional spam.
