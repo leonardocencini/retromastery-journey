@@ -77,6 +77,14 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Integrated into RC 0.6.6; author-reported unlock status is descriptive and does not change any visitor's saved checkboxes. 
 - Setting reference: https://gamefaqs.gamespot.com/ps2/538175-need-for-speed-hot-pursuit-2/faqs/19906
 
+## Author review — block 07/08 (2026-12-02)
+- Hardcore mastery completed, as reported by the author (97/97 in the base set); profile not independently checked.
+- Approximate playtime: 40 hours.
+- Overall difficulty: 7/10. Frustration: 7/10.
+- No missable achievements encountered in the author's run; not an exhaustive independent audit.
+- Recommended for intermediate racing players.
+- Integrated into RC 0.6.7 as an author mastery snapshot; visitor checklist data remains unchanged.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
