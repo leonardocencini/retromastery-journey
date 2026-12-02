@@ -8,13 +8,22 @@ Status: review candidate, **not approved for final publication**.
 - Both career trees require gold through event 31 for the bonus finale (PS2 wiki and GameFAQs).
 - Official Hardcore rules linked.
 
-## Manual acceptance checks (not executed yet)
-- [ ] Open homepage and guide on desktop and phone; confirm footer RC v0.6.0.
-- [ ] Check an unearned checklist entry for testing; verify counter, category and point total; reload and check persistence; undo test mark.
-- [ ] Combine search, category and completion filters, then clear filters.
-- [ ] Open guide notes; toggle another item; ensure notes remain expanded.
-- [ ] Export backup and import it in a separate browser; test invalid file rejection and non-destructive merge.
-- [ ] Verify cover, links, responsive layout and keyboard access.
+## User acceptance test — 2026-12-02
+
+User-reported result: **6 of 7 accepted**; one pending. This is a user acceptance result, not an independent automated browser test.
+
+- [x] Homepage and guide display correctly.
+- [x] Checking achievements updates counters.
+- [x] Progress persists after page reload.
+- [x] Filters and search work correctly.
+- [ ] Export and import of progress — not yet verified.
+- [x] Guide is comfortable to use on a smartphone.
+- [x] Content structure is satisfactory.
+
+### Additional technical checks not specifically reported
+- [ ] Check that expanded notes stay open when another item is toggled.
+- [ ] Check backup import in a separate browser, invalid-file rejection and non-destructive merge.
+- [ ] Verify keyboard navigation and individual external links.
 
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
