@@ -60,6 +60,12 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Only some achievements unlocked simultaneously; specific combinations were not identified.
 - Integrated into RC 0.6.4 as author recommendations, not guaranteed settings or confirmed stacking combinations.
 
+## Author review — block 05/08 (2026-12-02)
+- Approximately 5 million cumulative NFS points at the end of the two careers.
+- No dedicated farming: obtained naturally through ordinary gameplay.
+- Zone Cam considered very useful for points accumulation.
+- Integrated into RC 0.6.5: optional points cleanup, all 18 NFS milestone notes and Zone Cam note. No farming rate or guaranteed total claimed.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
