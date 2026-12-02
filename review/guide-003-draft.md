@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.3 · 2026-12-02 · author review 3/6
+Draft v0.1.4 · 2026-12-02 · author review 4/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -37,11 +37,20 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Five shiny stars obtained without problems. No additional tips supplied.
 - Ratings displayed at world level, not attributed to individual achievements or restricted challenges. No specific coin location inferred.
 
+## Author review — block 04/06 (2026-12-02)
+- Towers without power-ups: Hard; learn obstacle/enemy patterns, avoid repeated deaths, change stages and retry later. Not a verified death-counter reset.
+- Castle bosses: Medium; the key is having the required power-up at the right moment.
+- Mini Ghost Houses: Medium; Airships without power-ups: Medium; red-coin sessions (Worlds 1–8): Easy. No individual strategies supplied for these groups.
+- 5-4 No Stowaway Aboard: Very hard, hardest challenge of this phase; use Ice Flower or Penguin Suit rather than Fire Flower.
+- 6-6 Keeping the Clothes Dry: repeated practice and patience; no individual rating supplied.
+- 8-7 Spine Coaster Riches: maximize multi-coin brown blocks; no individual rating supplied.
+- Category ratings are not individual achievement ratings. Three specific author notes added to both route and general checklist. No new red-ring locations inferred.
+
 ## Review next
 - [x] General experience and controls
 - [x] Run 1 — 13-level sprint
 - [x] Run 2A — five shiny stars
-- [ ] Run 2B — Worlds 1–8 challenges
+- [x] Run 2B — Worlds 1–8 challenges
 - [ ] World 9 and miscellaneous
 - [ ] Final personal evaluation
 - Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
