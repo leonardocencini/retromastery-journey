@@ -52,6 +52,14 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - Police-officer events: relatively easy, no special technique identified.
 - Integrated into RC 0.6.3 as author experience, including late career and special pursuit notes. No exact event-specific winning setup or unlock is asserted.
 
+## Author review — block 04/08 (2026-12-02)
+- Race unlocks difficulty: medium.
+- Recommended general vehicles: McLaren cars unlocked near the end of the careers; exact model not specified.
+- Clean races: class E cars.
+- Choose random opponents and a strong class E vehicle to improve the chance of weaker opponents, where achievement conditions permit.
+- Only some achievements unlocked simultaneously; specific combinations were not identified.
+- Integrated into RC 0.6.4 as author recommendations, not guaranteed settings or confirmed stacking combinations.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
