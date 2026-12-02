@@ -8,6 +8,11 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Death count can persist across stage changes; removed advice to assume stage change resets counter. Normal saves only. No author mastery status claimed.
 - Separate achievement and route storage; backup includes route array; no changes to older guides. Static QA only; live browser and image rendering untested. Original badges omitted.
 
+## Structure approval — 2026-12-02
+- Author approved the route-first layout and established that roadmap and checklist placement must adapt to each game's nature.
+- Layout approval is separate from content validation, browser UAT and final publication.
+- Guide 003 retains its run-by-run and world-by-world structure; earlier guides remain unchanged.
+
 ## Review next
 - Confirm author current mastery status, sprint route and controls.
 - Review five-star route and red-ring lists, individual strategies, then UAT and final approval.
