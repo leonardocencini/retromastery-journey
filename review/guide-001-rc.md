@@ -10,15 +10,19 @@ Status: review candidate, **not approved for final publication**.
 
 ## User acceptance test — 2026-12-02
 
-User-reported result: **6 of 7 accepted**; one pending. This is a user acceptance result, not an independent automated browser test.
+User acceptance: **approved on 2026-12-02**. Six functions were reported working. The remaining backup function was accepted in scope after clarification, without an explicit successful round-trip test. This is user acceptance, not independent technical certification.
 
 - [x] Homepage and guide display correctly.
 - [x] Checking achievements updates counters.
 - [x] Progress persists after page reload.
 - [x] Filters and search work correctly.
-- [ ] Export and import of progress — not yet verified.
+- [x] Local JSON backup and transfer — accepted by the user after clarification; round-trip testing remains unconfirmed.
 - [x] Guide is comfortable to use on a smartphone.
 - [x] Content structure is satisfactory.
+
+### Scope decision — 2026-12-02
+- Direct import or synchronization from RetroAchievements profiles is explicitly out of scope. No API credentials, backend or account integration are planned.
+- Retain manual checkboxes, browser-local storage and JSON export/import.
 
 ### Additional technical checks not specifically reported
 - [ ] Check that expanded notes stay open when another item is toggled.
