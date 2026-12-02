@@ -1,9 +1,9 @@
-# Guide 001 — Release candidate 0.6.8
+# Guide 001 — Release candidate 0.9.0
 
 Status: **author review complete (8/8); final editorial checks and publication approval pending**.
 
 ## Baseline and verification status
-- Current checklist contains 97 entries totaling 678 points; internal totals checked. Exact official names, requirements and badge IDs require independent comparison with the current RA set.
+- Current checklist contains 97 entries totaling 678 points; internal totals checked. Titles, individual point values and high-level descriptions compared with the complete public Exophase catalog on 2 December 2026; current RA page confirms set totals and a subset of individual entries. Badge IDs and trigger logic remain open.
 - 97 unique local IDs retained; no storage key change.
 - Career finale prerequisites are described in the guide; full event-by-event source audit remains open.
 - Official Hardcore rules linked; individual external links still require validation.
@@ -93,10 +93,21 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - No best aspect or additional notes supplied; none invented.
 - Integrated into RC 0.6.8 as the author's final thoughts and enjoyment metric.
 
+## Editorial review — 2026-12-02 (RC 0.9.0)
+- Official RA game page and Exophase confirm 97 achievements, 678 points.
+- Compared all 97 titles, point values and high-level requirements with the complete Exophase catalog; no discrepancy in achievement titles or points found. Exophase is a secondary source and its accessible snapshot is older than today's date.
+- Official RA page provides 20 individual entries in the accessible paginated view; other entries available in search excerpts. Full official badge map not recovered.
+- NFS milestone source links corrected: they previously pointed to Across the Line! rather than the catalog. Corrected truncated Diablo 6.0 reward text where present. Added sourced detail for Ultimate Racer 30 and Championship 31.
+- Verified bonus event unlock prerequisites with NFS Wiki and GameFAQs. Ultimate Racer event types correspond to the PS2 wiki. Complete career configuration audit remains open; event advice is explicitly marked to confirm in game.
+- Special achievement links identified for Across the Line!, speed, endurance, Beat the Cops and 1 vs The Force. No official badge image IDs guessed.
+- Sources consulted: RA game 2999, Exophase catalog, PS2 NFS Wiki, SuperCheats walkthrough by AquaBlast, GameFAQs FAQ by scurty234.
+- No changes to checklist IDs, points, requirements, storage key or visitor progress.
+
 ## Content gates
 - [x] Complete eight-block author interview and integrate reported gameplay experience.
 - [ ] Verify remaining exact challenge settings where not supplied; preserve uncertainty.
-- [ ] Independently compare every entry and point value with the current official RA set; remove or correct unsupported source claims.
+- [x] Compare all 97 entries and point values with the complete public secondary catalog; confirm official aggregate totals.
+- [ ] Complete primary-source comparison of every RA entry and badge ID.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
 - [ ] Obtain correct original badge mapping, or explicitly approve a text-only release.
 - [ ] Confirm forum sharing with moderation where required; avoid promotional spam.
