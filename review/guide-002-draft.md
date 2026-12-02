@@ -1,6 +1,6 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.6, 2026-12-02. Author review 6/6 complete; final editorial and browser review pending. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Release candidate v0.9.0, 2026-12-02. Author review 6/6 and catalog editorial comparison complete; browser acceptance and release approval pending. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
@@ -9,7 +9,9 @@ Draft v0.1.6, 2026-12-02. Author review 6/6 complete; final editorial and browse
 - [x] Extra mixes
 - [x] Toy Room (six scored and five other challenges)
 - [x] Personal duration, difficulty, enjoyment and final advice
-- [ ] Final editorial and browser review
+- [x] Final catalog and gameplay-reference review
+- [ ] Browser acceptance test (not independently run)
+- [ ] Release approval
 
 ## Author review — block 01/06 (2026-12-02)
 - Device: smartphone.
@@ -66,6 +68,14 @@ Draft v0.1.6, 2026-12-02. Author review 6/6 complete; final editorial and browse
 - Negative: frustration from the score requirements of some individual microgames.
 - No new final tip supplied. Practical takeaway reuses earlier author advice about microgame variants and prior Album practice, labeled accordingly.
 - Author interview complete. Final source verification and browser checks remain open.
+
+## Editorial review — 2026-12-02 (RC 0.9.0)
+- Reopened official RA game #1199. Full public indexed catalog (45 entries) retrieved; exact title/point pairs compared programmatically in order, and all high-level requirements checked against the public descriptions. No discrepancies found. Older paginated snapshot separately confirms author mastery date, July 24, 2026. More recent indexed snapshot reports median 16h 1m.
+- Confirmed first story clear ends after the boss; later runs continue until lives are depleted. Corrected misleading score advice to replay. Verified Album crown logic, three Mix targets, unlock thresholds and basic controls against CyricZ's GameFAQs walkthrough and StrategyWiki toy documentation.
+- Clarified souvenir unlock thresholds versus RA targets and improved Big Hurl, Juggle Boy, Pyoro T, Snore Rope and Pong Ping guidance. Exact piano trigger sequence and precise microphone timing not tested; flagged as such. Juggle Boy remains without author difficulty rating.
+- All author ratings and personal notes preserved. No changes to IDs, point values, requirement strings or storage key.
+- Official supported hash page and image binary could not be opened by the research tool; link remains available from game page. No browser runtime test or Pages deployment verification. No badge images added; no forum post made.
+- Version 0.9.0 is a release candidate, not final publication.
 
 ## Sources
 - https://retroachievements.org/game/1199
