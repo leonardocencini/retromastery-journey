@@ -29,6 +29,15 @@ User acceptance: **approved on 2026-12-02**. Six functions were reported working
 - [ ] Check backup import in a separate browser, invalid-file rejection and non-destructive merge.
 - [ ] Verify keyboard navigation and individual external links.
 
+## Author review — block 01/08 (2026-12-02)
+- Mastery completion planned for today, not yet reported as completed.
+- Author recommends alternating careers and aiming for gold on the first successful completion.
+- Main difficulties: bonus pursuit events and long races (some 15 minutes or more; a bonus event about 30 minutes, exact event not yet identified).
+- Learn manual transmission early.
+- Manually disable Zone Cams in the pause menu when an achievement requires them off; not automatic.
+- For the 16-lap pursuit, avoid the slow Ford/second-gear approach; prefer a McLaren on Coastal Parklands and learn police behavior. Exact variant, successful completion and elapsed time not yet confirmed.
+- Integrated into RC 0.6.1 as author observations, not as verified achievement unlocks.
+
 ## Content gates
 - [ ] Author confirms personal strategies for difficult achievements, exact settings and any corrections.
 - [ ] Validate all career event setups against PS2 gameplay or reliable references.
