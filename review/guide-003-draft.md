@@ -1,5 +1,5 @@
 # Guide 003 — New Super Mario Bros. Wii
-Draft v0.1.1 · 2026-12-02 · author review 1/6
+Draft v0.1.2 · 2026-12-02 · author review 2/6
 Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardcore.docx (23 July 2026), read in full from Library. Actual original route: sprint, same-save shiny stars, cleanup. Reorganized into two passes (Run 2A/2B), not two new files. Current RA public set all 86 titles and values manually transcribed; internal total 788, 2 missables. Base only.
 
 ## Checks
@@ -21,9 +21,16 @@ Original source: Guida_RetroAchievements_New_Super_Mario_Bros_Wii_Mastery_Hardco
 - Original July guide rated essential. Main advice: follow the guide.
 - This confirms the overall approach, not every stage-specific technique or ring list.
 
+## Author review — block 02/06 (2026-12-02)
+- Exact 13-level route confirmed; Easy; first attempt; approximately 1 hour.
+- Critical sections: 5-4 raft and 5-Ghost House secret exit.
+- Advice: avoid consecutive deaths; author suggested closing emulator rather than risking repeated deaths.
+- Editorial qualification: do not close the emulator during the single-session Cake sprint. If aborting, start a new fresh file for the attempt. Outside the sprint, use normal saves; no claim that closing the emulator resets the death counter or reverses Super Guide appearance.
+- No specific stage technique beyond the previous guide was supplied.
+
 ## Review next
 - [x] General experience and controls
-- [ ] Run 1 — 13-level sprint
+- [x] Run 1 — 13-level sprint
 - [ ] Run 2A — five shiny stars
 - [ ] Run 2B — Worlds 1–8 challenges
 - [ ] World 9 and miscellaneous
