@@ -1,12 +1,12 @@
 # Guide 002 — WarioWare: Touched!
 
-Draft v0.1.3, 2026-12-02. Author review 3/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
+Draft v0.1.4, 2026-12-02. Author review 4/6 complete. RA public catalog snapshot: 45 entries, 516 points; all titles, point values and high-level requirements retrieved. Internal totals verified. Source page lists Lewenhart99 mastery on July 24, 2026. Input setup and roadmap now confirmed by author; individual unlock techniques remain unconfirmed. 
 
 ## Review blocks
 - [x] General experience and controls
 - [x] Story and score runs
 - [x] Album completion and hard microgames
-- [ ] Extra mixes
+- [x] Extra mixes
 - [ ] Toy Room (six scored and five other challenges)
 - [ ] Personal duration, difficulty, enjoyment and final advice
 - [ ] Final editorial and browser review
@@ -38,6 +38,15 @@ Draft v0.1.3, 2026-12-02. Author review 3/6 complete. RA public catalog snapshot
 - Only some missing microgames were difficult to unlock.
 - No additional Album tips supplied. No exact individual microgame or boss sequence inferred.
 - All nine Album ratings and general boss advice integrated separately from high-score ratings.
+
+## Author review — block 04/06 (2026-12-02)
+- Monster Megamix: hard.
+- Hardcore Mix: very hard; patience and luck.
+- Gnarly Mix: hard.
+- Prior Album practice: very useful.
+- Main advice: broad familiarity with the microgames.
+- No individual techniques supplied for Monster Megamix or Gnarly Mix; no specific winning sequence inferred.
+- All three Mix ratings, author notes and roadmap recommendation integrated.
 
 ## Sources
 - https://retroachievements.org/game/1199
