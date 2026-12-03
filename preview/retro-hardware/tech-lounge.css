@@ -1,0 +1,35 @@
+
+/* V2.0.2 — Tech Lounge. Visual assets are SVG, not enlarged thumbnails. */
+html{background:#0b1c34}
+body{background:#102746 url('tech-lounge.svg') center center / cover fixed no-repeat;isolation:auto}
+body:before,body:after{display:none}
+.masthead{max-width:1220px;padding:24px 18px 22px;gap:26px;min-height:145px}
+.mast-brand{gap:12px}
+.brand-symbol{width:clamp(120px,13vw,185px);height:auto;aspect-ratio:380/246;display:block;background:none;border:0;border-radius:0;box-shadow:none;transform:rotate(-9deg)}
+.brand-symbol:after{display:none}
+.brand-symbol img{width:100%;height:auto;display:block;filter:drop-shadow(0 3px 4px #0a244f88)}
+.wordmark{font-size:clamp(2rem,4vw,3.55rem)}
+.wordmark .brand-line{background:linear-gradient(#fff 8%,#dcebf9 39%,#8eaac6 48%,#fbfdff 56%,#b5cbe0 96%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.wordmark small{color:#eaf5ff;text-shadow:0 1px 3px #0d2548}
+.portal{max-width:1220px;width:calc(100% - 15vw);background:linear-gradient(130deg,#d9e7f2ce,#aac4dec2 46%,#dbeaf3d9);border:1.5px solid #e5f6ff;box-shadow:inset 0 0 0 2px #cce4fb80,inset 0 2px 3px #fff,0 12px 35px #06152f8a;backdrop-filter:blur(3px);border-radius:20px}
+.device-strip{background:linear-gradient(#edf5fcf2,#a8bcd1ec 51%,#c9dae9ea);border-bottom-color:#829ab4}
+.portal-inner{padding:21px}
+.library-titlebar{border-bottom-color:#6e8aa9;text-shadow:0 1px 0 #f6fbff}
+.library-titlebar h2{color:#142d4b}
+.library-titlebar p{color:#233b56}
+.console-group{background:linear-gradient(135deg,#f2f7fcea,#c6d9ecd9 60%,#dceaf6e8);border:1px solid #f5fcff;box-shadow:inset 0 1px 2px #fff,inset 0 0 0 2px #a4bdd580,0 5px 12px #203c6055}
+.console-heading{background:linear-gradient(115deg,#c5d5e5,#f7fcff 21%,#a7bacd 43%,#8ba4be 46%,#dae6f2 63%,#b5cadd 100%);border-bottom-color:#8ba3bb}
+.library-filters{background:#e8f2fbe0}
+.console-shortcuts a{background:linear-gradient(#f9fcff,#cbdbe9);box-shadow:inset 0 1px 0 #fff,0 2px 4px #19345242}
+.cover-stage{background:radial-gradient(ellipse at 50% 20%,#85a8d05c,transparent 58%),linear-gradient(150deg,#28476a,#0d213c);box-shadow:inset 0 3px 9px #0b1c36a0,inset 0 0 0 2px #b4d7f538,0 1px 1px #fff}
+.cover-hero{position:relative;background:linear-gradient(100deg,#eef5fbea,#d5e6f4e3 50%,#b2cee5bb),url('tech-lounge.svg') center 28%/cover;border-color:#fff;isolation:isolate}
+.cover-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 100% 25%,#8ca9c630,transparent 56%);pointer-events:none}
+.hero-cover{background:radial-gradient(ellipse at 50% 25%,#7ba1c38f,transparent 58%),linear-gradient(150deg,#2c4b72,#102744)}
+.guide-sidebar{background:linear-gradient(135deg,#e7f2f9f2,#c4d8e9e9)}
+.panel{background:linear-gradient(145deg,#fbfdff,#e6eff7)}
+.guide-content>h2,.guide-index-title{background:linear-gradient(120deg,#edf4fa,#b0c1d3 45%,#e0eaf4 68%,#c1d0df)}
+.preview-label{background:#eef5fbe8}
+footer{max-width:1220px;width:calc(100% - 15vw);background:#19344fda;backdrop-filter:blur(5px)}
+@media(min-width:1500px){.portal,footer{width:calc(100% - 22vw)}}
+@media(max-width:850px){.masthead{padding:18px 12px 17px;min-height:0;gap:15px}.brand-symbol{width:130px}.portal,footer{width:calc(100% - 32px)}body{background-position:center top}}
+@media(max-width:560px){body{background-attachment:scroll;background-size:auto 860px;background-repeat:repeat-y}.masthead{padding:14px 10px 12px}.brand-symbol{width:88px}.mast-brand{gap:7px}.wordmark{font-size:2rem}.wordmark .brand-line:nth-child(2){margin-left:17px}.portal,footer{width:calc(100% - 18px)}.portal-inner{padding:10px}.portal{backdrop-filter:none}}
