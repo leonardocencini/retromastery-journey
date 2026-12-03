@@ -1,5 +1,5 @@
 # Guide 004 — Crash Bandicoot 2
-Draft v0.1.4 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
+Draft v0.1.5 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
 
 ## Author review — block 01/07 (2026-12-03)
 - Mastery in progress. DuckStation; analog controls; device and controller model not specified.
@@ -55,3 +55,36 @@ All 27 deathless crate challenges rated. Ratings only; no individual unlock conf
 - Distribution: {"Easy":4,"Medium":11,"Hard":11,"Very hard":1}.
 - Hardest group: challenges requiring secret exits and death routes. Spaced Out is the sole Very hard rating; no single hardest achievement explicitly named.
 - Next: speedruns, bosses/miscellaneous, final assessment. Final assessment can remain pending while mastery is in progress.
+
+## Author review — block 05/07 (2026-12-03)
+Speedruns in progress; all 27 rated. No individual unlock confirmation or level-specific strategy supplied.
+- 1. Turtle Woods: Easy
+- 2. Snow Go: Easy
+- 3. Hang Eight: Easy
+- 4. The Pits: Easy
+- 5. Crash Dash: Easy
+- 6. Snow Biz: Medium
+- 7. Air Crash: Easy
+- 8. Bear It: Easy
+- 9. Crash Crush: Medium
+- 10. The Eel Deal: Medium
+- 11. Plant Food: Easy
+- 12. Sewer or Later: Medium
+- 13. Bear Down: Medium
+- 14. Road to Ruin: Medium
+- 15. Un-Bearable: Medium
+- 16. Hangin' Out: Medium
+- 17. Diggin' It: Easy
+- 18. Cold Hard Crash: Medium
+- 19. Ruination: Hard
+- 20. Bee-Having: Easy
+- 21. Piston It Away: Medium
+- 22. Rock It: Medium
+- 23. Night Fight: Medium
+- 24. Pack Attack: Medium
+- 25. Spaced Out: Hard
+- 26. Totally Bear: Hard
+- 27. Totally Fly: Medium
+- Distribution: {"Easy":10,"Medium":14,"Hard":3,"Very hard":0}.
+- Author movement technique: exploit slides and routes along the edges to avoid obstacles and go straight. Editorial qualification: use safe edge routes only. No single hardest speedrun identified; Ruination, Spaced Out and Totally Bear share the highest rating.
+- Next: bosses/miscellaneous and final assessment. Final assessment can remain provisional while mastery is in progress.
