@@ -39,3 +39,6 @@ Review workflow: design approval -> V0.1.0 -> author interview (setup, unlock ro
 - https://www.youtube.com/watch?v=x0I7GUhMf6E (28 skill chapter labels and timestamps; not gameplay-tested)
 - https://www.youtube.com/watch?v=xuX7kf27Or8 (additional skill chapters)
 - https://retroachievements.org/achievement/126114 (Practice Makes Perfect; individual page inaccessible, requirement visible on official set page)
+
+
+Author confirmed 2026-12-03 that Practice Makes Perfect is the only missing achievement. V0.1.0 created with complete inventory but explicit unresolved recipe prerequisites; see guide-005-draft.md.
