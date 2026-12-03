@@ -1,0 +1,120 @@
+/* v1.3.1 — render-aligned layout and contrast corrections. Loaded after every legacy style. */
+body.silver-nostalgia{color-scheme:light;--text:#14213e;--muted:#34465e;--cyan:#164a75;--green:#145333;--gold:#794815;--pink:#983937;--line:#9cb3ca;--panel:#edf4fc;--panel2:#dce8f4;--ink:#122142;--chrome:linear-gradient(112deg,#9db4ca 0%,#e9f1f8 14%,#aebfce 26%,#f7faff 39%,#8ca6c0 52%,#cfdfed 68%,#afc5d9 100%);--ice:linear-gradient(155deg,#f6faffec,#d4e4f3e8 50%,#b4cde5df);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:var(--ink)}
+body.silver-nostalgia>header.masthead{width:calc(100% - 48px);max-width:1390px;display:flex;align-items:flex-end;justify-content:space-between;gap:22px;padding:12px 0 16px}
+body.silver-nostalgia .masthead .mast-brand{flex:0 1 540px;min-width:0;gap:10px;align-items:center}
+body.silver-nostalgia .masthead .brand-controller{width:clamp(85px,12vw,160px);flex-shrink:0;filter:drop-shadow(0 1px 2px #effaff) drop-shadow(0 6px 6px #19395780)}
+body.silver-nostalgia .wordmark{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2rem,4vw,3.55rem);line-height:.87;letter-spacing:-.06em;filter:drop-shadow(0 3px 1px #25446e)}
+body.silver-nostalgia .wordmark small{font-size:.25em;letter-spacing:.04em;margin-top:12px;color:#fff;text-shadow:0 1px 3px #183553}
+body.silver-nostalgia .portal-nav{flex:1 1 550px;max-width:none;width:auto;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;align-items:stretch}
+body.silver-nostalgia .portal-nav a{min-height:45px;padding:9px 10px;font-size:clamp(.78rem,1.1vw,1.02rem);color:#152744!important;background:linear-gradient(#fbfdff,#d6e5f1 45%,#a8c0d8 50%,#e5f2fb);border:1px solid #fff;box-shadow:inset 0 1px 3px #fff,0 3px 7px #34577975;text-shadow:0 1px 1px #fff;border-radius:12px}
+body.silver-nostalgia .portal-nav a.active{background:linear-gradient(#d4f5ff,#80c4ed 42%,#257ebd 51%,#72caff);color:#102a47!important;box-shadow:inset 0 0 5px white,0 0 8px #80d5ff,0 3px 7px #214c78}
+body.silver-nostalgia>main.portal{width:calc(100% - 48px);max-width:1390px;border-radius:24px;padding:10px;border:2px solid #eefaff;box-shadow:inset 0 0 0 2px #b1cce385,inset 0 1px 8px white,0 9px 24px #23446370;background:linear-gradient(135deg,#dceaf68c,#9ebbd594 60%,#dcebf590);backdrop-filter:blur(4px)}
+body.silver-nostalgia .portal-inner{padding:10px 12px 12px}
+body.silver-nostalgia .portal :is(p,li,dt,dd,summary,th,td,label,small,.muted,.mastery-status,.achievement-group,.author-note,.evidence-key dt,.evidence-key dd,.author-insights h3,.achievement-text summary,.event-type,.points,.visit,.cat-title,.stat span,.metric span){color:#243b58!important;text-shadow:none}
+body.silver-nostalgia .portal :is(h1,h2,h3,h4,strong,.route-stat,.mastery-metrics dd){color:#122142;text-shadow:none}
+body.silver-nostalgia .portal a:not(.btn):not(.guide-sidebar a):not(.guide-quicknav a):not(.console-shortcuts a){color:#124777;text-decoration-color:#164a75}
+body.silver-nostalgia .portal .item.done label strong,body.silver-nostalgia .portal .success-note{color:#145333!important}
+body.silver-nostalgia .portal .notice :is(p,strong){color:#5d3b0d!important}
+body.silver-nostalgia .portal .panel{background:var(--ice);border:1px solid white;box-shadow:inset 0 0 0 1px #ffffff90,0 4px 11px #274a6f45}
+body.silver-nostalgia .portal .item,body.silver-nostalgia .portal .route-ach,body.silver-nostalgia .portal .route-task{background:#f4f8fc; border-color:#a9bdd0;color:#14213e}
+body.silver-nostalgia .portal .route-ach small{opacity:1}
+body.silver-nostalgia .portal .route-ach:has(input:checked){opacity:1;background:#d9efdf}
+body.silver-nostalgia .portal .crash-level,body.silver-nostalgia .portal .mama-recipe,body.silver-nostalgia .portal .mama-skill,body.silver-nostalgia .portal .backup-tools,body.silver-nostalgia .portal .category-card,body.silver-nostalgia .portal .crash-deps>div,body.silver-nostalgia .portal .route-grid>div{background:#edf4fb;color:#14213e;border:1px solid #a9bdd0}
+body.silver-nostalgia .portal .category-card[aria-pressed=true]{background:#c9e6f8;border-color:#235d8c}
+body.silver-nostalgia .portal .category-card strong,body.silver-nostalgia .portal .category-card .cat-title{color:#14213e!important}
+body.silver-nostalgia .portal .level-grid td,body.silver-nostalgia .portal .level-grid th{border-bottom:1px solid #a9bdd0}
+body.silver-nostalgia .portal .event-icon{color:#183858;background:var(--chrome);border:1px solid white;opacity:1}
+body.silver-nostalgia .portal input,body.silver-nostalgia .portal select{color:#14213e;background:#f7fbff;accent-color:#216b9b}
+body.silver-nostalgia .portal .btn.primary,body.silver-nostalgia .portal button,body.silver-nostalgia .portal .btn.secondary{color:#14213e!important}
+body.silver-nostalgia .portal .btn.primary{background:linear-gradient(#f9fdff,#b1d6ef 47%,#83b6d9 52%,#e0f3ff)}
+body.silver-nostalgia .portal .library{margin:0}
+body.silver-nostalgia .portal .library-titlebar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;margin:0 0 14px;border:1px solid white;border-radius:15px;background:var(--chrome);box-shadow:inset 0 1px 2px #fff,0 4px 10px #24466a4d}
+body.silver-nostalgia .portal .library-titlebar h2{color:#14213e;font:italic 900 clamp(1.7rem,3vw,2.7rem)/1.15 Arial,sans-serif;letter-spacing:-.045em;background:none;padding:0;margin:0;border:0;box-shadow:none;display:flex;align-items:center;gap:10px}
+body.silver-nostalgia .library-titlebar svg{width:44px;height:34px;flex-shrink:0}
+body.silver-nostalgia .portal .library-titlebar p{margin:0;font-size:1.02rem;font-style:italic;text-align:right}
+body.silver-nostalgia .library-filters{margin:0 0 14px;padding:12px 16px;background:linear-gradient(160deg,#e7f2fbc9,#abc5e0b0);border:1px solid white;border-radius:14px}
+body.silver-nostalgia .library-filter-fields{grid-template-columns:minmax(0,2fr) minmax(0,.9fr) auto;gap:12px}
+body.silver-nostalgia .library-filter-fields input,body.silver-nostalgia .library-filter-fields select{min-height:47px;font-size:1rem}
+body.silver-nostalgia .library-filter-fields label{font-size:.86rem}
+body.silver-nostalgia .portal #library-results{font-size:.86rem;color:#243b58}
+body.silver-nostalgia .console-shortcuts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
+body.silver-nostalgia .console-shortcuts a{flex:1 1 130px;min-height:38px;padding:5px 10px;justify-content:center;gap:7px}
+body.silver-nostalgia .console-shortcuts small{display:none}
+body.silver-nostalgia .console-shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+body.silver-nostalgia .console-shelves .console-group{display:flex;flex-direction:column;grid-column:auto!important;padding:0;border:1px solid #fff;border-radius:20px;overflow:visible;background:linear-gradient(140deg,#f4f9ffed,#c1d4e9e3 54%,#d9e8f4ec);box-shadow:inset 0 1px 4px #fff,0 6px 12px #29466e50}
+body.silver-nostalgia .console-group .console-heading{display:flex;flex-wrap:nowrap;min-height:54px;padding:9px 15px;gap:10px;border-radius:19px 19px 0 0;border-bottom:1px solid #fff;background:repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 3px),var(--chrome);box-shadow:inset 0 1px 3px #fff,0 2px 6px #7898b75c}
+body.silver-nostalgia .console-heading h3{font-size:clamp(1.14rem,2vw,1.55rem);letter-spacing:-.035em;color:#14213e;margin:0}
+body.silver-nostalgia .console-heading .console-chip{font-size:.95rem;background:#dfe9f3c9;color:#14213e;padding:5px 8px;border-radius:7px}
+body.silver-nostalgia .console-heading .console-count{font-size:.9rem;font-style:italic;color:#243b58;white-space:nowrap;margin-left:auto}
+body.silver-nostalgia .console-group .library-grid{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px}
+body.silver-nostalgia .console-group .library-grid:has(>article:not([hidden]):only-child),body.silver-nostalgia .console-group[data-visible-count="1"] .library-grid{grid-template-columns:minmax(0,1fr)}
+body.silver-nostalgia .console-group .library-game:not([hidden]){display:flex;flex-direction:column;align-items:stretch;gap:5px;width:100%;max-width:none!important;margin:0;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;backdrop-filter:none}
+body.silver-nostalgia .console-group[data-visible-count="1"] .library-game:not([hidden]){display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);align-items:center;gap:16px}
+body.silver-nostalgia .console-group .library-game .cover-stage{height:clamp(186px,18vw,248px);min-height:0;padding:12px 17px 18px;display:flex;align-items:center;justify-content:center;overflow:visible;background:radial-gradient(ellipse at 50% 90%,#8da9c880,transparent 60%);border-radius:0}
+body.silver-nostalgia .console-group .library-game .cover-halo{display:none}
+body.silver-nostalgia .console-group .box-perspective{display:block;width:94%;max-width:215px;max-height:none;height:auto;aspect-ratio:var(--cover-ratio);perspective:1000px;position:relative}
+body.silver-nostalgia #console-ps2 .box-perspective,body.silver-nostalgia #console-wii .box-perspective{width:77%;max-width:167px}
+body.silver-nostalgia #console-ds .box-perspective{width:90%;max-width:198px}
+body.silver-nostalgia #console-ds .library-game .cover-stage{height:clamp(180px,16vw,216px)}
+body.silver-nostalgia .box-front{width:100%;height:100%;border-radius:3px;box-shadow:9px 12px 15px #1e385f65;transform:rotateY(12deg) rotateX(1deg);transform-style:preserve-3d;overflow:visible}
+body.silver-nostalgia .box-front:after{left:auto;right:100%;width:13px;transform-origin:right center;transform:rotateY(-48deg);background:linear-gradient(90deg,#ffffff7a,var(--case-color) 45%,#18233375);border:1px solid #eff8ff99}
+body.silver-nostalgia .box-front:before{display:none}
+body.silver-nostalgia .portal .library-game .box-front img.real-cover{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;opacity:1;transform:none;display:block;box-shadow:none;border:1px solid #e6f3ff;border-radius:3px}
+body.silver-nostalgia .library-cover-link:hover .box-front,body.silver-nostalgia .library-cover-link:focus-visible .box-front{transform:rotateY(0deg) translateY(-4px)}
+body.silver-nostalgia .portal .library-game .details{padding:5px 2px 7px;gap:9px;min-width:0}
+body.silver-nostalgia .library-game h4{font-family:Arial,sans-serif;font-size:clamp(1.05rem,1.7vw,1.48rem);font-style:italic;line-height:1.15;font-weight:800;margin:0;min-height:0;letter-spacing:-.025em}
+body.silver-nostalgia .library-game h4 a{color:#101d40!important}
+body.silver-nostalgia .portal .library-game p{font-size:.92rem;line-height:1.35;min-height:0;margin:0}
+body.silver-nostalgia .library-game .status,body.silver-nostalgia .mastery-badge{font-size:.84rem;font-weight:700;color:#10492b;background:linear-gradient(#edfff0,#b1e6bd);border:1px solid #fff;padding:6px 11px;line-height:1.3;border-radius:999px;white-space:normal}
+body.silver-nostalgia .guide-provisional .status,body.silver-nostalgia .mastery-badge.provisional{color:#664008;background:linear-gradient(#fff7d9,#f2d18a)}
+body.silver-nostalgia .library-game .actions{gap:8px;align-items:center;flex-wrap:wrap}
+body.silver-nostalgia .library-game .actions .btn{min-height:42px;font-size:.85rem;padding:8px 12px}
+body.silver-nostalgia .library-ra{font-size:.82rem}
+body.silver-nostalgia .library-summary{margin:18px 0 0}
+body.silver-nostalgia .library-summary .metric-grid{margin:8px 0}
+body.silver-nostalgia .library-summary .metric{padding:9px 12px;background:var(--chrome);box-shadow:inset 0 1px 2px white}
+body.silver-nostalgia .library-summary .metric strong{font-size:1.6rem}
+body.silver-nostalgia .portal section[aria-labelledby=about]{background:var(--ice);color:#14213e;border:1px solid #fff}
+body.silver-nostalgia .portal .cover-hero{grid-template-columns:minmax(155px,22%) minmax(0,1fr) minmax(100px,22%);min-height:265px;padding:18px 28px;gap:24px;background:linear-gradient(110deg,#f4faffce,#d0e3f4b0 55%,#a9c8e3bf),url('silver-wallpaper.svg') center 37%/cover;border-radius:18px}
+body.silver-nostalgia .portal .cover-hero:after,body.silver-nostalgia .portal .cover-hero:before{display:none}
+body.silver-nostalgia .cover-hero .hero-cover img.real-cover{max-height:236px;max-width:100%;width:auto;height:auto;transform:perspective(950px) rotateY(10deg);box-shadow:-7px 3px 0 #465b72,9px 12px 16px #28466666}
+body.silver-nostalgia .cover-hero h1{color:#101d40!important;font:italic 900 clamp(2rem,3.5vw,3.5rem)/1.05 Arial,sans-serif;letter-spacing:-.04em;margin:8px 0 12px;text-shadow:0 1px 0 white}
+body.silver-nostalgia .cover-hero .tags{gap:7px;margin:10px 0}
+body.silver-nostalgia .cover-hero .tag{font-size:.9rem;color:#163755;background:linear-gradient(#fbfdff,#cbdff0);padding:7px 12px;box-shadow:inset 0 1px 2px white,0 2px 4px #527ca34a}
+body.silver-nostalgia .cover-hero .tag:first-child{font-size:1.14rem;font-style:italic;padding-left:0;background:none;border:0;box-shadow:none;font-weight:bold;flex-basis:100%}
+body.silver-nostalgia .cover-hero .hero-quick{margin-top:12px}
+body.silver-nostalgia .game-motif{max-height:225px;width:100%;opacity:.94;filter:drop-shadow(1px 4px 7px #3a577c60)}
+body.silver-nostalgia .guide-quicknav{max-width:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:8px;margin:12px 0 14px;gap:7px;border:1px solid white;border-radius:14px;background:#d1e4f398;box-shadow:inset 0 1px 2px white}
+body.silver-nostalgia .guide-quicknav a{font-size:.97rem;min-height:47px;padding:8px 5px;background:var(--chrome);color:#122142!important}
+body.silver-nostalgia .guide-quicknav a:first-child{background:linear-gradient(#d9f6ff,#9acdf0 45%,#69addc 50%,#d2f3ff)}
+body.silver-nostalgia .portal .guide-layout{grid-template-columns:minmax(210px,25%) minmax(0,1fr);gap:14px;align-items:start}
+body.silver-nostalgia .portal .guide-sidebar{background:var(--ice);padding:12px;border-radius:16px;border:1px solid white;box-shadow:inset 0 1px 2px white,0 5px 11px #34567955;gap:0;top:10px}
+body.silver-nostalgia .guide-index-title{font-size:1.2rem;font-style:italic;color:#14213e;background:var(--chrome);padding:10px;border-radius:9px;margin:0 0 5px}
+body.silver-nostalgia .portal .guide-sidebar a{font-size:.96rem;min-height:43px;line-height:1.3;background:transparent;border:0;border-bottom:1px solid #9eb4cc;border-radius:0;padding:9px 7px;box-shadow:none;color:#14213e!important;font-weight:600;gap:7px}
+body.silver-nostalgia .portal .guide-sidebar a:before{content:"";width:10px;height:10px;flex-shrink:0;background:#f4faff;border:1px solid #7396b7;border-radius:50%;box-shadow:inset 0 1px 1px white}
+body.silver-nostalgia .portal .guide-sidebar a:first-of-type,body.silver-nostalgia .portal .guide-sidebar a:hover,body.silver-nostalgia .portal .guide-sidebar a:focus-visible{background:linear-gradient(#eefaff,#c1e1f6);border-radius:8px}
+body.silver-nostalgia .portal .guide-content{min-width:0}
+body.silver-nostalgia .portal .guide-introduction{padding:15px;border-radius:17px}
+body.silver-nostalgia .portal .guide-introduction>h2,body.silver-nostalgia .portal .guide-content>h2{font:italic 800 clamp(1.35rem,2.2vw,1.9rem)/1.2 Arial,sans-serif;background:var(--chrome);border:1px solid #fff;border-radius:11px;padding:10px 12px;color:#122142;text-shadow:none}
+body.silver-nostalgia .portal .guide-introduction .intro-top{grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:15px;align-items:start}
+body.silver-nostalgia .gameplay-frame{background:var(--chrome);padding:5px;border:1px solid white;border-radius:12px}
+body.silver-nostalgia .gameplay-frame img{width:100%;height:auto;max-height:285px;min-height:140px;object-fit:contain;border-radius:8px;background:#d8e6f4}
+body.silver-nostalgia .gameplay-frame figcaption{font-size:.78rem}
+body.silver-nostalgia .intro-summary p.intro-description{font-size:1.02rem;line-height:1.48;color:#14213e!important;margin:0 0 12px}
+body.silver-nostalgia .intro-summary .mastery-metrics,body.silver-nostalgia .intro-summary .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+body.silver-nostalgia .intro-summary .mastery-metrics>div,body.silver-nostalgia .intro-summary .stat{background:linear-gradient(#f8fcff,#d1e3f3);border:1px solid white;box-shadow:0 2px 4px #53799c3d;padding:10px 9px;border-radius:9px;min-width:0}
+body.silver-nostalgia .intro-summary .mastery-metrics dt{font-size:.78rem;line-height:1.3;opacity:1}
+body.silver-nostalgia .intro-summary .mastery-metrics dd,body.silver-nostalgia .intro-summary .stat strong{font-size:1.18rem;line-height:1.25;color:#14213e!important;margin:5px 0 0}
+body.silver-nostalgia .intro-summary .stat span{font-size:.83rem}
+body.silver-nostalgia .intro-author-details{margin:14px 0 0;padding:12px;border:1px solid white;border-radius:10px;background:#f0f7fbc9}
+body.silver-nostalgia .intro-author-details .panel{background:transparent;box-shadow:none;border:0;padding:0;margin:0 0 10px}
+body.silver-nostalgia .intro-author-details .panel:last-child{margin-bottom:0}
+body.silver-nostalgia .intro-author-details h2{font-size:1.05rem;margin:4px 0 8px;background:none;border:0;padding:0}
+body.silver-nostalgia .intro-author-details p{font-size:.94rem;margin-bottom:8px}
+body.silver-nostalgia .intro-author-details summary{cursor:pointer;font-weight:700;font-size:.93rem}
+body.silver-nostalgia .portal .intro-facts{margin:8px 0 0;font-size:.9rem;line-height:1.5}
+body.silver-nostalgia>footer{max-width:1390px;width:calc(100% - 48px);margin:14px auto 16px;background:var(--chrome);border:1px solid white;color:#14213e;border-radius:16px;box-shadow:inset 0 1px 2px white,0 4px 10px #254b724f}
+@media(min-width:1200px){body.silver-nostalgia>main.portal{width:calc(100% - 110px)}body.silver-nostalgia>header.masthead,body.silver-nostalgia>footer{width:calc(100% - 110px)}}
+@media(max-width:900px){body.silver-nostalgia>header.masthead{display:block;padding:10px 0;max-width:none}body.silver-nostalgia .masthead .mast-brand{margin-bottom:13px}body.silver-nostalgia .portal-nav{width:100%;gap:5px}body.silver-nostalgia .console-group[data-visible-count="1"] .library-game:not([hidden]){grid-template-columns:minmax(0,41%) minmax(0,1fr);gap:10px}body.silver-nostalgia .portal .guide-layout{grid-template-columns:180px minmax(0,1fr)}body.silver-nostalgia .portal .guide-sidebar a{font-size:.84rem}}
+@media(max-width:700px){body.silver-nostalgia>header.masthead,body.silver-nostalgia>main.portal,body.silver-nostalgia>footer{width:calc(100% - 16px);max-width:none}body.silver-nostalgia>main.portal{padding:5px;border-radius:16px}body.silver-nostalgia .portal-inner{padding:6px}body.silver-nostalgia .masthead .brand-controller{width:79px}body.silver-nostalgia .wordmark{font-size:clamp(1.75rem,7vw,2.5rem)}body.silver-nostalgia .portal-nav a{font-size:.76rem;min-height:42px;padding:6px 3px}body.silver-nostalgia .portal .library-titlebar{padding:10px 12px;margin-bottom:9px}body.silver-nostalgia .portal .library-titlebar h2{font-size:1.6rem}body.silver-nostalgia .library-titlebar svg{width:31px;height:26px}body.silver-nostalgia .portal .library-titlebar p{display:none}body.silver-nostalgia .library-filters{padding:10px;margin-bottom:10px}body.silver-nostalgia .library-filter-fields{grid-template-columns:minmax(0,1fr) auto;gap:8px}body.silver-nostalgia .library-search-field{grid-column:1/-1}body.silver-nostalgia .console-shortcuts{gap:5px;margin-bottom:10px}body.silver-nostalgia .console-shortcuts a{flex:1 1 44%;font-size:.8rem}body.silver-nostalgia .console-shelves{grid-template-columns:1fr;gap:12px}body.silver-nostalgia .console-group .console-heading{padding:9px 10px;min-height:44px}body.silver-nostalgia .console-group .library-grid{padding:11px;gap:10px}body.silver-nostalgia .console-group .library-game .cover-stage{height:190px;padding:9px 12px 13px}body.silver-nostalgia .console-group .box-perspective{width:98%;max-width:168px}body.silver-nostalgia #console-ps2 .box-perspective,body.silver-nostalgia #console-wii .box-perspective{width:91%;max-width:126px}body.silver-nostalgia #console-ds .box-perspective{width:94%;max-width:152px}body.silver-nostalgia #console-ds .library-game .cover-stage{height:155px}body.silver-nostalgia .console-group[data-visible-count="1"] .library-game:not([hidden]){grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:10px}body.silver-nostalgia .library-game h4{font-size:1.08rem}body.silver-nostalgia .portal .library-game p{font-size:.81rem}body.silver-nostalgia .library-game .status{font-size:.75rem;padding:5px 7px}body.silver-nostalgia .library-game .actions .btn{min-height:44px;padding:6px 9px}body.silver-nostalgia .portal .cover-hero{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:12px;padding:12px;min-height:0}body.silver-nostalgia .cover-hero h1{font-size:clamp(1.25rem,5.6vw,2rem)}body.silver-nostalgia .cover-hero .hero-cover img.real-cover{max-height:175px}body.silver-nostalgia .cover-hero .tag{font-size:.72rem;padding:4px 7px}body.silver-nostalgia .cover-hero .tag:first-child{font-size:.9rem}body.silver-nostalgia .game-motif{position:absolute;right:0;bottom:0;opacity:.19;width:90px}body.silver-nostalgia .guide-quicknav{grid-template-columns:repeat(2,minmax(0,1fr));padding:5px;gap:5px}body.silver-nostalgia .guide-quicknav a{font-size:.84rem;min-height:44px}body.silver-nostalgia .portal .guide-layout{display:block}body.silver-nostalgia .portal .guide-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:none;gap:2px;padding:8px;margin-bottom:12px}body.silver-nostalgia .guide-index-title{grid-column:1/-1;font-size:1.05rem}body.silver-nostalgia .portal .guide-sidebar a{min-height:40px;font-size:.8rem}body.silver-nostalgia .portal .guide-introduction{padding:10px}body.silver-nostalgia .portal .guide-introduction .intro-top{grid-template-columns:1fr}body.silver-nostalgia .gameplay-frame img{max-height:245px}body.silver-nostalgia .intro-author-details{padding:9px}}
+@media(prefers-reduced-motion:reduce){body.silver-nostalgia .box-front{transition:none}}
