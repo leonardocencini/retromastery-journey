@@ -1,5 +1,5 @@
 # Guide 004 — Crash Bandicoot 2
-Draft v0.1.3 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
+Draft v0.1.4 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
 
 ## Author review — block 01/07 (2026-12-03)
 - Mastery in progress. DuckStation; analog controls; device and controller model not specified.
@@ -22,3 +22,36 @@ Draft v0.1.3 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 
 - Prefer separate secret-exit visits after obtaining crystal and clear gem where compatible. Editorial clarification: prioritize required exit dependencies (Bear Down and Diggin' It unlock alternate starts for earlier levels' full crate routes).
 - Main clear-gem difficulty: backtracking with death routes; no individual level technique or difficulty inferred.
 - Roadmap confirmed by author; no ordering changes requested. Next: deathless crates, speedruns, bosses/miscellaneous and final review.
+
+## Author review — block 04/07 (2026-12-03)
+All 27 deathless crate challenges rated. Ratings only; no individual unlock confirmation or new level-specific strategy supplied.
+- 1. Turtle Woods: Easy
+- 2. Snow Go: Easy
+- 3. Hang Eight: Medium
+- 4. The Pits: Easy
+- 5. Crash Dash: Medium
+- 6. Snow Biz: Medium
+- 7. Air Crash: Easy
+- 8. Bear It: Medium
+- 9. Crash Crush: Medium
+- 10. The Eel Deal: Medium
+- 11. Plant Food: Medium
+- 12. Sewer or Later: Medium
+- 13. Bear Down: Hard
+- 14. Road to Ruin: Hard
+- 15. Un-Bearable: Hard
+- 16. Hangin' Out: Hard
+- 17. Diggin' It: Hard
+- 18. Cold Hard Crash: Hard
+- 19. Ruination: Hard
+- 20. Bee-Having: Hard
+- 21. Piston It Away: Hard
+- 22. Rock It: Medium
+- 23. Night Fight: Hard
+- 24. Pack Attack: Medium
+- 25. Spaced Out: Very hard
+- 26. Totally Bear: Hard
+- 27. Totally Fly: Medium
+- Distribution: {"Easy":4,"Medium":11,"Hard":11,"Very hard":1}.
+- Hardest group: challenges requiring secret exits and death routes. Spaced Out is the sole Very hard rating; no single hardest achievement explicitly named.
+- Next: speedruns, bosses/miscellaneous, final assessment. Final assessment can remain pending while mastery is in progress.
