@@ -86,3 +86,6 @@ Death routes require reaching the skull platform without deaths; exact route, ba
 - RA community guide indexed but direct full page access failed: https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back (older missable counts may be stale; current official set and revision author take precedence).
 
 Next: author approval of roadmap architecture, detailed level-by-level implementation, full catalog review, author interview, editorial review, UAT, release approval. No guide HTML or homepage changes in this design phase. No domain/hosting change.
+
+
+Structure approved by author 2026-12-03. Draft implementation v0.1.0 created; see guide-004-draft.md.
