@@ -1,5 +1,5 @@
 # Guide 004 — Crash Bandicoot 2
-Draft v0.1.5 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
+Draft v0.1.6 · 2026-12-03. Structure approved by user. 80 entries, 852 points, 3 missables. Full secondary Exophase catalog transcribed, visible official RA subset cross-checked, no claim of full individual official comparison. 72 distinct route tasks: 25 crystals, 37 clear gems, 5 colored, 5 warps. All 80 achievement IDs represented; red missable duplicate synchronized. 27 levels, six rooms. Same-save proposed route; return after Bear Down and Diggin' It. Author status: mastery in progress (block 01); no completed mastery claimed. No cover or badge images used pending permission/verification. CSP inherited; local scripts, independent storage keys, JSON backup. Static QA only; live deployment and browser runtime not tested. Noindex maintained; Mario RC unchanged. Sources: https://retroachievements.org/game/10432, https://www.exophase.com/game/crash-bandicoot-2-cortex-strikes-back-retro/achievements/, https://gamefaqs.gamespot.com/ps/196987-crash-bandicoot-2-cortex-strikes-back/faqs/41802, https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back. Remaining: author interview, exact red gem inputs, complete crate counts and precise path details, direct official requirements and speed timing, ending trigger, UAT, release approval.
 
 ## Author review — block 01/07 (2026-12-03)
 - Mastery in progress. DuckStation; analog controls; device and controller model not specified.
@@ -88,3 +88,21 @@ Speedruns in progress; all 27 rated. No individual unlock confirmation or level-
 - Distribution: {"Easy":10,"Medium":14,"Hard":3,"Very hard":0}.
 - Author movement technique: exploit slides and routes along the edges to avoid obstacles and go straight. Editorial qualification: use safe edge routes only. No single hardest speedrun identified; Ruination, Spaced Out and Totally Bear share the highest rating.
 - Next: bosses/miscellaneous and final assessment. Final assessment can remain provisional while mastery is in progress.
+
+## Author review — block 06/07 (2026-12-03)
+All 12 boss/miscellaneous achievements explicitly reported unlocked by the author. Not independently account-verified; visitors' checkboxes unchanged.
+- Insane in the Brain: unlocked; Easy. No additional strategy supplied.
+- Blood Brothers: unlocked; Easy. No additional strategy supplied.
+- Tiger in a Spotlight: unlocked; Easy. No additional strategy supplied.
+- Master Exploder: unlocked; Easy. No additional strategy supplied.
+- Perfect Enemy: unlocked; Easy. No additional strategy supplied.
+- You Got the Dud!: unlocked; Easy. The no-jump restriction comes almost naturally during this fight.
+- A Cutthroat Challenge: unlocked; Medium. Use slide attacks.
+- Super Sharp Shooter: unlocked; not rated. Take more time and use as little Wumpa ammunition as possible rather than repeatedly pressing the fire button.
+- Most Miserable Life: unlocked; Easy. Jump on Polar ten times in Warp Room 2.
+- Darkness of the Unknown: unlocked; Hard. Use a video walkthrough or a level map as an essential reference for the run without fireflies.
+- Hello Darkness My Old Friend: unlocked; Very hard. Use a video walkthrough or a level map as an essential reference for the run without fireflies.
+- The Craziest Diamond: unlocked; Hard. No additional strategy supplied.
+- Both darkness achievements confirmed, replacing earlier uncertainty. No specific video/map URL supplied. No invented video references.
+- Secret ending confirmed unlocked, but no author technique or exact trigger supplied; no inference that every individual gem/box/time achievement is unlocked.
+- Mastery and speedruns remain in progress; block 07 final assessment may be provisional. Final publication and browser UAT not approved.
