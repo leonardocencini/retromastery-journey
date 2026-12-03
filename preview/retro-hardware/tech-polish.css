@@ -1,0 +1,15 @@
+/* V2.0.3 — title descenders, PS2-inspired towers and accessible reset controls. */
+.wordmark{line-height:1.04;overflow:visible;padding:3px 8px 4px 0}
+.wordmark .brand-line{line-height:1.12;padding:.04em .14em .11em .025em;margin-bottom:-.08em;overflow:visible;display:block;width:max-content}
+.wordmark small{margin-top:7px;line-height:1.4}
+.home-page{background-image:url('tech-lounge-towers.svg')}
+.home-page .library-titlebar{border:1px solid #d5e8fb;border-radius:12px;padding:15px 19px;background:linear-gradient(100deg,#eaf4fbe8,#ccdfefe3 50%,#b4cde5b0),url('tech-lounge-towers.svg') center 53%/cover;box-shadow:inset 0 1px 2px #fff,0 3px 8px #18355340}
+.home-page .library-titlebar h2{color:#142d4b}
+.home-page .portal{background:linear-gradient(130deg,#d9e7f2ce,#aac4dec2 46%,#dbeaf3d9),url('tech-lounge-towers.svg') center top/100% auto no-repeat}
+.reset-action{color:#772b28!important;background:linear-gradient(#fff4f1,#edd7d3 45%,#dfb9b2 48%,#f1dfdb)!important;border-color:#bc8d84!important;box-shadow:inset 0 1px 1px #fff,0 2px 0 #9c746c!important}
+.reset-action:hover{filter:brightness(1.05)}
+.reset-action:active{transform:translateY(2px);box-shadow:inset 0 2px 4px #73352e35!important}
+.reset-confirmation{display:none;margin:10px 0 0;padding:10px 12px;border:1px solid #9db8a6;background:#e6f4ea;color:#235b3c;border-radius:7px;font-size:.88rem}
+.reset-confirmation:not(:empty){display:block}
+@media(max-width:850px){.wordmark .brand-line{padding-right:.1em}}
+@media(max-width:560px){.wordmark{font-size:clamp(1.4rem,7.4vw,2rem);padding-right:3px}.wordmark .brand-line:nth-child(2){margin-left:15px}.brand-symbol{flex:0 0 74px;width:74px}.mast-brand{max-width:100%}.home-page .library-titlebar{padding:10px 12px}.home-page .portal{background-size:100% 100%,auto 860px}}
