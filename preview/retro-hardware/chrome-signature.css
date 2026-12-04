@@ -1,0 +1,13 @@
+/* V2.0.6 — Chrome signature. Preserve the approved Memory Space layout. */
+.mast-brand{gap:9px;overflow:visible}
+.brand-symbol{width:clamp(115px,12vw,174px);aspect-ratio:430/298;transform:rotate(-5deg);flex-shrink:0}
+.brand-symbol img{display:block;width:100%;height:auto}
+.wordmark{width:clamp(225px,29vw,402px);padding:3px 0 6px;min-width:0;flex:0 1 auto}
+.wordmark .brand-art{display:block;width:100%;height:auto;max-width:100%;overflow:visible}
+.wordmark small{font-size:clamp(8px,.86vw,11px);text-align:center;letter-spacing:.19em;line-height:1.45;margin:1px 0 0;text-shadow:0 1px 3px #0b2040}
+.home-page,.game-page{background-image:url('memory-lounge.svg')}
+.home-page .library-titlebar{background-image:linear-gradient(90deg,#f0f7fdeb 0%,#dcebf6e8 28%,#d1e4f3af 49%,#b1d1ec10 78%,#102b4b05 100%),url('memory-lounge.svg')}
+.game-page .cover-hero{background-image:linear-gradient(100deg,#dceaf5df 0%,#e8f1f8ed 25%,#ecf5fce8 55%,#c9e0f3ae 78%,#9fbfd944 100%),url('memory-lounge.svg')}
+.library-titlebar h2 .library-emblem{width:78px;height:auto;flex-shrink:0;filter:drop-shadow(0 3px 3px #29496755)}
+@media(max-width:850px){.wordmark{width:clamp(210px,44vw,360px)}.brand-symbol{width:125px}}
+@media(max-width:560px){.mast-brand{gap:5px;width:100%;max-width:100%}.brand-symbol{width:82px;flex:0 0 82px}.wordmark{width:min(245px,calc(100% - 87px));padding:2px 0 4px}.wordmark small{font-size:7px;letter-spacing:.12em}.library-titlebar h2 .library-emblem{width:48px}}
