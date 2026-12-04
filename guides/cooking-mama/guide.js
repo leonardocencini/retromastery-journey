@@ -17,7 +17,7 @@ document.querySelectorAll('.category-card').forEach(el=>el.addEventListener('cli
 $('export-progress').addEventListener('click',exportProgress);$('import-progress').addEventListener('click',()=>$('import-file').click());$('import-file').addEventListener('change',importProgress);
 
 $('clear-filters').addEventListener('click',()=>{$('search').value='';$('filter').value='all';$('category').value='all';render();});
-$('search').addEventListener('input',render);$('filter').addEventListener('change',render);$('category').addEventListener('change',render);$('reset').addEventListener('click',()=>{if(confirm('Reset your local achievement and roadmap progress?')){checked.clear();route.clear();saveRoute();persist();render();}});render();
+$('search').addEventListener('input',render);$('filter').addEventListener('change',render);$('category').addEventListener('change',render);function resetProgress(){if(!confirm('Reset ALL local checks for this guide? This cannot be undone.'))return;checked.clear();route.clear();saveRoute();persist();$('search').value='';$('filter').value='all';$('category').value='all';render();const status=$('reset-status');if(status)status.textContent=persistent?'All local checks cleared.':'Checks cleared for this session; browser storage is unavailable.';const backup=$('backup-status');if(backup)backup.textContent='';}$('reset').addEventListener('click',resetProgress);$('reset-top').addEventListener('click',resetProgress);render();
 
 // Open collapsed Warp Rooms before following internal route links.
 function revealAnchor(){const target=document.getElementById(location.hash.slice(1));if(!target)return;const room=target.closest('details.world-route');if(room&&!room.open){room.open=true;target.scrollIntoView({block:'start'});}}
