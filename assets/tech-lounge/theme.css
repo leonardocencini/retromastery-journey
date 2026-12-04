@@ -196,3 +196,21 @@ footer{max-width:1220px;width:calc(100% - 15vw);background:#19344fda;backdrop-fi
 .library-titlebar h2 .library-emblem{width:78px;height:auto;flex-shrink:0;filter:drop-shadow(0 3px 3px #29496755)}
 @media(max-width:850px){.wordmark{width:clamp(210px,44vw,360px)}.brand-symbol{width:125px}}
 @media(max-width:560px){.mast-brand{gap:5px;width:100%;max-width:100%}.brand-symbol{width:82px;flex:0 0 82px}.wordmark{width:min(245px,calc(100% - 87px));padding:2px 0 4px}.wordmark small{font-size:7px;letter-spacing:.12em}.library-titlebar h2 .library-emblem{width:48px}}
+
+/* Release compatibility for guide-specific components, preserving the approved controls. */
+.game-page{--game-accent:#a64e27;--game-tint:#f5e9dd}
+.game-page[data-game="need-for-speed-hot-pursuit-2"]{--game-accent:#426ca9;--game-tint:#dce7f4}
+.game-page[data-game="warioware-touched"]{--game-accent:#a77b31;--game-tint:#f4ead1}
+.game-page[data-game="new-super-mario-bros-wii"]{--game-accent:#a64940;--game-tint:#f3e3df}
+.game-page[data-game="cooking-mama"]{--game-accent:#458679;--game-tint:#dfede6}
+.route-task:has(input:checked),.route-ach:has(input:checked){background:#e5f3e9;border-color:#82aa92}
+.mama-checks .route-task{flex:1 1 160px}
+.level-grid{overflow-wrap:anywhere}
+.run-title{font-size:1.15rem;font-weight:800;color:#263f5e;margin:16px 0 8px}
+.secret-note{background:#e4edf7;border:1px solid #abc0d8;border-left:3px solid #4476af;padding:9px 12px;border-radius:6px}
+.author-note,.author-verdict{background:#e8eff7;border-left:3px solid #7497bf;padding:10px 12px;border-radius:6px}
+.mama-skill h3,.mama-recipe h3,.crash-level h3{margin:0 0 8px}
+.route-stat{display:inline-block;margin:4px 0}
+.guide-quicknav a{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.mastery-badge.provisional{background:linear-gradient(#fff8df,#f0d7a2);color:#80520e;border-color:#c3a366}
+@media(max-width:560px){.hero-quick .reset-action{font-size:.75rem;padding:6px 9px}.mama-checks{display:block}.mama-checks .route-task{width:100%}}
